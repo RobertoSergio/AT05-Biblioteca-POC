@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_50">#FAFAFA</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_800">#424242</color>
+    <color name="gray_900">#212121</color>
+    <color name="background">@color/white</color>
+    <color name="card_background">@color/gray_100</color>
+    <color name="text_primary">@color/black</color>
+    <color name="text_secondary">@color/gray_600</color>
+    <color name="gray_dark">@color/gray_600</color>
+    <color name="gray_darker">@color/gray_900</color>
+    <color name="primary">@color/black</color>
+    <color name="secondary">@color/gray_800</color>
+    <color name="error">@color/gray_900</color>
+    <color name="status_stopped">@color/gray_500</color>
+    <color name="status_walking">@color/gray_700</color>
+    <color name="status_running">@color/black</color>
+    <color name="compass_red">@color/gray_800</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_700">#FF6200EE</color>
+</resources>

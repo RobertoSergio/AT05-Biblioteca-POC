@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">TB06</string>
+    <string name="status_stopped">PARADO</string>
+    <string name="status_walking">CAMINHANDO</string>
+    <string name="status_running">CORRENDO</string>
+    <string name="status_moving">EM MOVIMENTO</string>
+    <string name="status_turning">VIRANDO</string>
+    <string name="welcome_message">Bem-vindo ao</string>
+    <string name="app_title">RunTracker</string>
+    <string name="name_hint">Nome completo</string>
+    <string name="email_hint">E-mail</string>
+    <string name="password_hint">Senha</string>
+    <string name="confirm_password_hint">Confirmar senha</string>
+    <string name="login_title">Entrar</string>
+    <string name="register_title">Cadastrar</string>
+    <string name="no_account">Não tem conta? Cadastre-se</string>
+    <string name="have_account">Já tem conta? Entrar</string>
+    <string name="field_required">Campo obrigatório</string>
+    <string name="invalid_email">E-mail inválido</string>
+    <string name="password_mismatch">Senhas não coincidem</string>
+    <string name="invalid_credentials">Credenciais inválidas</string>
+    <string name="register_success">Cadastro realizado com sucesso!</string>
+    <string name="toggle_register">Não tem conta? Cadastre-se</string>
+    <string name="catch_all">Acompanhe todas as suas corridas</string>
+</resources>
